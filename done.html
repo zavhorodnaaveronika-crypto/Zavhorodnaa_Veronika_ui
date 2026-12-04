@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Замовлення оформлено</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=15">
+</head>
+<body class="page-product">
+  <header class="header">
+    <button type="button" class="header__menu" aria-label="Меню" aria-expanded="false">
+      <span></span>
+    </button>
+    <nav class="header__nav" aria-label="Головне меню">
+      <a href="index.html">Головна</a>
+      <a href="product.html">Каталог</a>
+      <a href="#">Про нас</a>
+    </nav>
+
+    <div class="header__actions">
+      <button type="button" class="header__icon" aria-label="Пошук">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.25"></circle>
+          <path d="M16 16.5 20 20.5"></path>
+        </svg>
+      </button>
+      <button type="button" class="header__icon header__icon--wish" aria-label="Обране">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 19.4 5.6 13.2a3.8 3.8 0 0 1 5.2-5.5L12 8.8l1.2-1.1a3.8 3.8 0 0 1 5.2 5.5L12 19.4z"></path>
+        </svg>
+        <span class="wish-count" hidden>0</span>
+      </button>
+      <a class="header__icon header__icon--cart" href="cart.html" aria-label="Кошик">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.2 8.2h11.6l-.9 10.2H7.1L6.2 8.2z"></path>
+          <path d="M9 8.1V6.6a3 3 0 0 1 6 0v1.5"></path>
+        </svg>
+        <span class="cart-count" hidden>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="done">
+    <div class="done__card">
+      <h1>Замовлення оформлено</h1>
+      <p class="done__hello" data-order="hello"></p>
+      <p class="done__number">номер <b data-order="number"></b></p>
+      <p class="done__lead" data-order="lead"></p>
+      <ol class="done__steps">
+        <li><span>1</span>Звіримо камеру, адресу і спосіб оплати.</li>
+        <li><span>2</span>Надішлемо SMS з підтвердженням. Якщо до кінця дня його не буде, передзвонимо.</li>
+        <li><span>3</span><span data-order="next"></span></li>
+      </ol>
+      <dl class="done__summary">
+        <div>
+          <dt>Камера</dt>
+          <dd data-order="camera"></dd>
+        </div>
+        <div>
+          <dt>Доставка</dt>
+          <dd data-order="delivery"></dd>
+        </div>
+        <div>
+          <dt>Оплата</dt>
+          <dd data-order="payment"></dd>
+        </div>
+        <div>
+          <dt>Сума</dt>
+          <dd data-order="total"></dd>
+        </div>
+      </dl>
+      <a class="done__home" href="index.html">на головну</a>
+    </div>
+
+    <div class="done__missing" hidden>
+      <h1>замовлення не знайдено</h1>
+      <p>Схоже, оформлення ще не завершене.</p>
+      <a class="done__home" href="product.html">перейти до товару</a>
+    </div>
+  </main>
+
+  <script src="js/script.js?v=13"></script>
+</body>
+</html>

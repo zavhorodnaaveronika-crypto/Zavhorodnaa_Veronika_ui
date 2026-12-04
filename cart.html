@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кошик</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=15">
+</head>
+<body class="page-product">
+  <header class="header">
+    <button type="button" class="header__menu" aria-label="Меню" aria-expanded="false">
+      <span></span>
+    </button>
+    <nav class="header__nav" aria-label="Головне меню">
+      <a href="index.html">Головна</a>
+      <a href="product.html">Каталог</a>
+      <a href="#">Про нас</a>
+    </nav>
+
+    <div class="header__actions">
+      <button type="button" class="header__icon" aria-label="Пошук">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.25"></circle>
+          <path d="M16 16.5 20 20.5"></path>
+        </svg>
+      </button>
+      <button type="button" class="header__icon header__icon--wish" aria-label="Обране">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 19.4 5.6 13.2a3.8 3.8 0 0 1 5.2-5.5L12 8.8l1.2-1.1a3.8 3.8 0 0 1 5.2 5.5L12 19.4z"></path>
+        </svg>
+        <span class="wish-count" hidden>0</span>
+      </button>
+      <a class="header__icon header__icon--cart" href="cart.html" aria-label="Кошик">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.2 8.2h11.6l-.9 10.2H7.1L6.2 8.2z"></path>
+          <path d="M9 8.1V6.6a3 3 0 0 1 6 0v1.5"></path>
+        </svg>
+        <span class="cart-count" hidden>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="basket">
+    <div class="basket__item">
+      <div class="basket__photo">
+        <img src="images/koshik.png" alt="Olympus mju II">
+      </div>
+      <div class="basket__info">
+        <h1 class="basket__name">плівковий фотоапарат<br>olympus mju II</h1>
+        <p class="basket__price">13 000 грн</p>
+        <div class="basket__tools">
+          <div class="qty">
+            <button type="button" data-qty="-1" aria-label="Менше">−</button>
+            <span class="qty__value">1</span>
+            <button type="button" data-qty="1" aria-label="Більше">+</button>
+          </div>
+          <button type="button" class="basket__remove" aria-label="Прибрати з кошика">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 7h14"></path>
+              <path d="M9 7V5.2h6V7"></path>
+              <path d="M8 7.2 8.8 19h6.4l.8-11.8"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="basket__empty" hidden>
+      <p>кошик порожній</p>
+      <a href="product.html">перейти до товару</a>
+    </div>
+    <a class="basket__order" href="checkout.html">оформити замовлення</a>
+  </main>
+
+  <script src="js/script.js?v=13"></script>
+</body>
+</html>

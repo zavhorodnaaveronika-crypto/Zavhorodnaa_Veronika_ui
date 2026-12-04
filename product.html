@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olympus mju II</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=15">
+</head>
+<body class="page-product">
+  <header class="header">
+    <button type="button" class="header__menu" aria-label="Меню" aria-expanded="false">
+      <span></span>
+    </button>
+    <nav class="header__nav" aria-label="Головне меню">
+      <a href="index.html">Головна</a>
+      <a href="product.html">Каталог</a>
+      <a href="#">Про нас</a>
+    </nav>
+
+    <div class="header__actions">
+      <button type="button" class="header__icon" aria-label="Пошук">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.25"></circle>
+          <path d="M16 16.5 20 20.5"></path>
+        </svg>
+      </button>
+      <button type="button" class="header__icon header__icon--wish" aria-label="Обране">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 19.4 5.6 13.2a3.8 3.8 0 0 1 5.2-5.5L12 8.8l1.2-1.1a3.8 3.8 0 0 1 5.2 5.5L12 19.4z"></path>
+        </svg>
+        <span class="wish-count" hidden>0</span>
+      </button>
+      <a class="header__icon header__icon--cart" href="cart.html" aria-label="Кошик">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.2 8.2h11.6l-.9 10.2H7.1L6.2 8.2z"></path>
+          <path d="M9 8.1V6.6a3 3 0 0 1 6 0v1.5"></path>
+        </svg>
+        <span class="cart-count" hidden>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="product">
+    <p class="crumbs">
+      <a href="index.html">головна</a> / плівкові фотоапарати / olympus mju II
+    </p>
+
+    <div class="product__layout">
+      <div class="product__media">
+        <div class="gallery">
+          <div class="gallery__stage">
+            <button type="button" class="gallery__nav gallery__nav--prev" aria-label="Попереднє фото">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6 8.5 12l6 6"></path></svg>
+            </button>
+            <img class="gallery__main" src="images/product/01-front.png" alt="Olympus mju II спереду">
+            <span class="gallery__flash" aria-hidden="true"></span>
+            <button type="button" class="gallery__nav gallery__nav--next" aria-label="Наступне фото">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"></path></svg>
+            </button>
+            <span class="gallery__count">1/4</span>
+          </div>
+          <div class="gallery__thumbs">
+            <button type="button" class="gallery__thumb is-active" aria-label="Фото 1">
+              <img src="images/product/01-front.png" alt="Olympus mju II спереду">
+            </button>
+            <button type="button" class="gallery__thumb" aria-label="Фото 2">
+              <img src="images/product/02-top.png" alt="Olympus mju II зверху">
+            </button>
+            <button type="button" class="gallery__thumb" aria-label="Фото 3">
+              <img src="images/product/03-side.png" alt="Olympus mju II збоку">
+            </button>
+            <button type="button" class="gallery__thumb" aria-label="Фото 4">
+              <img src="images/product/04.png" alt="Olympus mju II, четвертий ракурс">
+            </button>
+          </div>
+        </div>
+
+        <ul class="perks">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h16v8.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V9.5Z"></path><path d="M8 9.5 9.2 6h5.6L16 9.5"></path><circle cx="12" cy="14" r="2.2"></circle></svg>
+            <span>Компактний та легкий</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 16.5a4.5 4.5 0 0 1-.4-8.9A6 6 0 0 1 18 9.2 3.8 3.8 0 0 1 17.5 16.5"></path><path d="M8 18.5c.6.8 1.4 1.2 2.2 1.2h3.6c.8 0 1.6-.4 2.2-1.2"></path></svg>
+            <span>Захист від негоди</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 13.4 8l4.6.2-3.6 2.9 1.3 4.4L12 13.2 8.3 15.5 9.6 11 6 8.2 10.6 8 12 3.5Z"></path></svg>
+            <span>Висока якість знімків</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.2 5.8 13a3.7 3.7 0 0 1 5.1-5.3L12 8.7l1.1-1a3.7 3.7 0 0 1 5.1 5.3L12 19.2Z"></path></svg>
+            <span>Стильний дизайн</span>
+          </li>
+        </ul>
+
+        <section class="box">
+          <h2>комплектація</h2>
+          <div class="box__row">
+            <figure>
+              <img src="images/product/case.png" alt="Фірмовий чохол">
+              <figcaption>фірмовий чохол</figcaption>
+            </figure>
+            <figure>
+              <img src="images/product/strap.png" alt="Ремінець на руку">
+              <figcaption>ремінець на руку</figcaption>
+            </figure>
+            <figure>
+              <img src="images/product/battery.png" alt="Батарейка CR123A">
+              <figcaption>батарейка CR123A</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="box">
+          <h2>плівка</h2>
+          <div class="box__row">
+            <figure>
+              <img src="images/product/film-lomo.png" alt="Lomochrome Purple">
+              <figcaption>LOMOCHROME purple XR 100-400<br>35 mm</figcaption>
+            </figure>
+            <figure>
+              <img src="images/product/film-400tx.png" alt="Kodak Professional 400TX">
+              <figcaption>Kodak Professional<br>400TX, 35 mm</figcaption>
+            </figure>
+            <figure>
+              <img src="images/product/film-ektar.png" alt="Kodak Professional Ektar 100">
+              <figcaption>Kodak Professional<br>Ektar 100, 35 mm</figcaption>
+            </figure>
+          </div>
+        </section>
+      </div>
+
+      <div class="product__info">
+        <h1 class="product__name">плівковий фотоапарат<br>olympus mju II</h1>
+        <p class="rating">
+          <span class="stars" aria-hidden="true">
+            <svg viewBox="0 0 20 20"><path d="m10 1.8 2.1 4.6 5 .5-3.8 3.3 1.1 4.9L10 12.8 5.6 15.1 6.7 10.2 2.9 6.9l5-.5L10 1.8Z"></path></svg>
+            <svg viewBox="0 0 20 20"><path d="m10 1.8 2.1 4.6 5 .5-3.8 3.3 1.1 4.9L10 12.8 5.6 15.1 6.7 10.2 2.9 6.9l5-.5L10 1.8Z"></path></svg>
+            <svg viewBox="0 0 20 20"><path d="m10 1.8 2.1 4.6 5 .5-3.8 3.3 1.1 4.9L10 12.8 5.6 15.1 6.7 10.2 2.9 6.9l5-.5L10 1.8Z"></path></svg>
+            <svg viewBox="0 0 20 20"><path d="m10 1.8 2.1 4.6 5 .5-3.8 3.3 1.1 4.9L10 12.8 5.6 15.1 6.7 10.2 2.9 6.9l5-.5L10 1.8Z"></path></svg>
+            <svg class="is-half" viewBox="0 0 20 20"><defs><linearGradient id="star-half" x1="0" y1="0" x2="1" y2="0"><stop offset="50%" stop-color="#171717"/><stop offset="50%" stop-color="#171717" stop-opacity="0"/></linearGradient></defs><path d="m10 1.8 2.1 4.6 5 .5-3.8 3.3 1.1 4.9L10 12.8 5.6 15.1 6.7 10.2 2.9 6.9l5-.5L10 1.8Z"></path></svg>
+          </span>
+          <span>4,5 (10 відгуків)</span>
+        </p>
+        <p class="product__price">13 000 грн</p>
+        <div class="product__text">
+          <p>Olympus mju-II — одна з найпопулярніших плівкових камер у світі. Вона поєднує преміальний дизайн, високу якість зйомки та неймовірну простоту використання. Камера створена для тих, хто хоче ловити справжні емоції без складних налаштувань.</p>
+          <p>Завдяки компактному корпусу mju-II легко поміщається в кишеню чи сумку, тому завжди поруч у подорожах, на прогулянках і в повсякденному житті. Автофокус і вбудований спалах дозволяють отримувати чіткі, атмосферні фото в будь-яких умовах.</p>
+          <p>Це ідеальний вибір як для новачків у плівковій фотографії, так і для досвідчених поціновувачів, які цінують надійність і неповторну естетику плівкових кадрів.</p>
+        </div>
+
+        <h2 class="product__heading">характеристики</h2>
+        <table class="specs">
+          <tbody>
+            <tr><th>Тип</th><td>компактна плівкова камера</td></tr>
+            <tr><th>Фокусування</th><td>автофокус</td></tr>
+            <tr><th>Спалах</th><td>вбудований</td></tr>
+            <tr><th>Діафрагма</th><td>f/2.8</td></tr>
+            <tr><th>Плівка</th><td>35 мм</td></tr>
+            <tr><th>Живлення</th><td>батарея CR123A, 1 шт.</td></tr>
+            <tr><th>Розміри</th><td>115 × 60 × 35 мм</td></tr>
+            <tr><th>Вага</th><td>135 г</td></tr>
+            <tr><th>Стан</th><td>відмінний, перевірена, повністю справна</td></tr>
+          </tbody>
+        </table>
+
+        <section class="box box--ship">
+          <h2>доставка та оплата</h2>
+          <div class="ship">
+            <p>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v8H3z"></path><path d="M14 10h4l3 3v2h-7z"></path><circle cx="7" cy="17.5" r="1.6"></circle><circle cx="18" cy="17.5" r="1.6"></circle></svg>
+              Самовивіз
+            </p>
+            <p>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v10H4z"></path><path d="M4 8 12 13l8-5"></path></svg>
+              Відправка<br>1-2 дні
+            </p>
+            <p>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="1.5"></rect><path d="M3 10h18"></path></svg>
+              Оплата на карту або при отриманні
+            </p>
+          </div>
+        </section>
+
+        <a class="cart" href="cart.html?add=1">додати в кошик</a>
+        <button type="button" class="wish">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.2 5.8 13a3.7 3.7 0 0 1 5.1-5.3L12 8.7l1.1-1a3.7 3.7 0 0 1 5.1 5.3L12 19.2Z"></path></svg>
+          <span>Додати в обране</span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/script.js?v=13"></script>
+</body>
+</html>

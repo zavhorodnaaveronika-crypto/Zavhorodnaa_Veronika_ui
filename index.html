@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мій сайт</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=16">
+</head>
+<body>
+  <header class="header">
+    <button type="button" class="header__menu" aria-label="Меню" aria-expanded="false">
+      <span></span>
+    </button>
+    <nav class="header__nav" aria-label="Головне меню">
+      <a href="#">Головна</a>
+      <a href="product.html">Каталог</a>
+      <a href="#">Про нас</a>
+    </nav>
+
+    <div class="header__actions">
+      <button type="button" class="header__icon" aria-label="Пошук">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.25"></circle>
+          <path d="M16 16.5 20 20.5"></path>
+        </svg>
+      </button>
+      <button type="button" class="header__icon header__icon--wish" aria-label="Обране">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 19.4 5.6 13.2a3.8 3.8 0 0 1 5.2-5.5L12 8.8l1.2-1.1a3.8 3.8 0 0 1 5.2 5.5L12 19.4z"></path>
+        </svg>
+        <span class="wish-count" hidden>0</span>
+      </button>
+      <a class="header__icon header__icon--cart" href="cart.html" aria-label="Кошик">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.2 8.2h11.6l-.9 10.2H7.1L6.2 8.2z"></path>
+          <path d="M9 8.1V6.6a3 3 0 0 1 6 0v1.5"></path>
+        </svg>
+        <span class="cart-count" hidden>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="images/main_photo.png" alt="Плівкова камера Olympus на плитці">
+    </section>
+
+    <section class="shots" aria-label="Як виглядають фотографії">
+      <div class="shots__head">
+        <p class="shots__kicker">Як виглядають фотографії на</p>
+        <h2 class="shots__title">Olympus mju II?</h2>
+      </div>
+
+      <div class="shots__grid">
+        <button class="shot shot--lamp" type="button"><img src="images/Frame 4.jpg" alt="Лампа і шахи"></button>
+        <button class="shot shot--trees" type="button"><img src="images/Frame 6.jpg" alt="Дерева"></button>
+        <button class="shot shot--room" type="button"><img src="images/Frame 7.jpg" alt="Зал"></button>
+        <button class="shot shot--sea" type="button"><img src="images/Frame 8.jpg" alt="Море"></button>
+        <button class="shot shot--rainbow" type="button"><img src="images/Frame 5.jpg" alt="Веселка"></button>
+        <button class="shot shot--beach" type="button"><img src="images/Frame 9.jpg" alt="Пляж"></button>
+        <button class="shot shot--cafe" type="button"><img src="images/Frame 10.jpg" alt="Кухня"></button>
+        <button class="shot shot--coast" type="button"><img src="images/Frame 11.jpg" alt="Берег"></button>
+        <button class="shot shot--dining" type="button"><img src="images/Frame 12.jpg" alt="Вечеря"></button>
+        <button class="shot shot--bench" type="button"><img src="images/Frame 13.jpg" alt="Лавка вночі"></button>
+        <button class="shot shot--couple" type="button"><img src="images/Frame 14.jpg" alt="Пара біля вежі"></button>
+        <button class="shot shot--alley" type="button"><img src="images/Frame 15.jpg" alt="Темна вулиця"></button>
+        <button class="shot shot--crowd" type="button"><img src="images/Frame 16.jpg" alt="Натовп біля будівлі"></button>
+      </div>
+    </section>
+
+    <dialog class="viewer">
+      <button class="viewer__close" type="button" aria-label="Закрити">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+      <button class="viewer__nav viewer__nav--prev" type="button" aria-label="Попереднє фото">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"></path></svg>
+      </button>
+      <img class="viewer__photo" alt="" draggable="false">
+      <button class="viewer__nav viewer__nav--next" type="button" aria-label="Наступне фото">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"></path></svg>
+      </button>
+      <p class="viewer__count"></p>
+    </dialog>
+
+    <section class="about">
+      <h2 class="about__title">Для кого підходить цей фотоапарат<br>та які в нього переваги?</h2>
+
+      <article class="about__who">
+        <h3>Для кого підходить</h3>
+        <p>Він добре підходить для початківців. Для тих, хто хоче знімати легко, швидко й без складних налаштувань. Ідеальний для подорожей, прогулянок, вечірок і повсякденних моментів.</p>
+      </article>
+
+      <article class="about__pros">
+        <h3>Які в нього переваги</h3>
+        <p>Компактний корпус, автоматичний фокус, вбудований спалах і проста система керування. Камеру легко взяти з собою куди завгодно, а плівкові кадри мають живу, атмосферну картинку.</p>
+      </article>
+    </section>
+
+    <section class="guide">
+      <h2 class="guide__title">Чи складно розібратися як працює фотоапарат?</h2>
+      <p class="guide__lead">коротка відповідь, ні)</p>
+
+      <div class="guide__board">
+        <div class="guide__side guide__side--left">
+          <article class="callout" data-arrow="timer">
+            <img src="images/guide/btn-timer.png" alt="Кнопка таймера і пульта">
+            <p>Кнопка зі значком таймера/пульта — автоспуск і дистанційне керування. Автоспуск робить кадр приблизно через 12 секунд після натискання спуску. Для дистанційного керування потрібен сумісний пульт Olympus.</p>
+          </article>
+          <article class="callout" data-arrow="flash">
+            <img src="images/guide/btn-flash.png" alt="Кнопка режимів спалаху">
+            <p>Кнопка зі значком ⚡ — режими спалаху. Не просто «увімкнути/вимкнути»: нею перемикаються автоматичний спалах, зменшення червоних очей, примусовий спалах, вимкнення спалаху та нічні режими.</p>
+          </article>
+        </div>
+
+        <div class="guide__center">
+          <img class="guide__camera" src="images/guide/camera.png" alt="Задня панель Olympus">
+          <article class="callout callout--lcd" data-arrow="lcd">
+            <img src="images/guide/lcd.png" alt="Екранчик камери">
+            <p>Екранчик показує дату й час, кількість кадрів, рівень заряду батарейки та вибраний режим зйомки — наприклад, зі спалахом, без спалаху чи з таймером.</p>
+          </article>
+        </div>
+
+        <div class="guide__side guide__side--right">
+          <article class="callout" data-arrow="mode">
+            <img src="images/guide/btn-mode.png" alt="Кнопка MODE QUARTZDATE">
+            <p>MODE — керує датою/часом, які друкуються на фотографії.</p>
+          </article>
+          <article class="callout" data-arrow="set">
+            <img src="images/guide/btn-set.png" alt="Кнопка SET">
+            <p>SET — змінює конкретне значення при налаштуванні: рік, місяць, день, години, хвилини.</p>
+          </article>
+          <article class="callout" data-arrow="rewind">
+            <img src="images/guide/btn-rewind.png" alt="Кнопка перемотування плівки">
+            <p>Маленька втоплена кнопка біля MODE/SET — це примусове перемотування плівки назад у касету, якщо хочеш витягнути плівку до того, як відзняла весь рулон.</p>
+          </article>
+        </div>
+
+        <svg class="guide__arrows" aria-hidden="true"></svg>
+      </div>
+
+      <div class="shutter">
+        <img class="shutter__photo" src="images/guide/second.png" alt="Камера збоку, кнопка спуску">
+        <p class="shutter__text">Велика кнопка спуску зверху камери — напівнатискання = фокус + замір експозиції, повне натискання = зробити фото.</p>
+        <svg class="shutter__arrow" aria-hidden="true"></svg>
+      </div>
+    </section>
+
+    <section class="start">
+      <h2 class="start__title">Що треба для початку?</h2>
+
+      <div class="start__grid">
+        <figure class="start__film">
+          <img src="images/guide/incide1.png" alt="Відкритий відсік для плівки">
+          <figcaption>плівка 135 типу сюди)</figcaption>
+        </figure>
+
+        <p class="start__mood">а також гарний настрій</p>
+
+        <figure class="start__battery">
+          <img src="images/guide/incide2.png" alt="Відсік для батарейки">
+          <figcaption>батарейка CR123A або<br>DL123A типу сюди</figcaption>
+        </figure>
+      </div>
+
+      <div class="start__band">
+        <a class="start__button" href="product.html">перейти до товару</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js?v=13"></script>
+</body>
+</html>
